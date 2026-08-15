@@ -4,7 +4,7 @@
 I am excited to share that I have completed my second project for week 2 of AnalystLab Africa's Data Analytics Intern program. This week's project revolved around the performance analysis of a company, Superstore. Using Tableau, I developed a Dashboard displaying various visualisations of Sales, Profits and Orders all with respect to different features such as States, Customer Segment, Product category and Sub-category etc.
 
 
-❗**Major Key Insights derived from this assignment include:**
+❗Major Key Insights derived from this assignment include:
 
 🔶  Eastern (e.g New York) and Western (e.g Los Angeles) region states display the highest performance outputs for the company as far as profits are concerned. While, more Southern states reflect poorer levels of performance. 🔶 Despite fluctuating values in Sales, there is an overall linear growth of company Profits during the period between 2014 and 2017. Fluctuations in sales primarily occur with peaks during the September to December period and troughs occurring during the mid year period between May to June.
 
@@ -15,7 +15,7 @@ I am excited to share that I have completed my second project for week 2 of Anal
 🔶 Products that fall under technology related sub-categories, such as; Copiers, Phones and Appliances, are the highest performing products when it comes to profits. However, furniture related sub-category products, such as Tables (profit = -$17,725) and Bookcases (profit = -$3,473) are the worst performing products in terms of profits. Being the only products in the product line to produce losses. 
 
 
-❗**Skills developed and used:**
+❗Skills developed and used:
 
 ✅ Tableau
 
@@ -33,7 +33,7 @@ I am excited to share that I have completed my second project for week 2 of Anal
 
 ✅Business strategy creation
 
-❗**Recommendations:**
+❗Recommendations:
 
 ⚪ Increased inter-product connectivity features & varied versions of Tech products
 
